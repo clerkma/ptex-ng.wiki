@@ -4,7 +4,7 @@
 
 * to merge `catcode` and `kcatcode` into one
 
-* to update `lccode/uccode/sfcode`
+* to update `lccode`/`uccode`/`sfcode`
 
 * to enlarge kinsoku penalty table (> 256)
 
@@ -13,3 +13,5 @@
 * `\rangecatcode`
 
 * `\pdfcompresslevel`
+
+* `\pdfximage` or `\XeTeXpicfile`
