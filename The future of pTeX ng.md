@@ -8,8 +8,8 @@ pTeX-ng's array, `eqtb`, will be splited into serval sparse dynamic arrays and o
 
 Embedding a dynamic programming language is there on the todo list of pTeX-ng. However, I haven't decided which one should be embedded in, and these languages are now taking into consideration:
 
-* Scheme（GNU Guile）
-* JavaScript (V8)
+* Scheme (GNU Guile)
+* JavaScript (Google V8/SpiderMonkey)
 * **Ruby (mruby)**
 * Lua
 
