@@ -1,27 +1,39 @@
-# Mac OS X
+`ptex-ng` has passed the test on OS X (Yosemite, MacBook Pro) and on Windows 7, and is now ready to be released. Here are the guide for installation and serval sample for testing.
 
-I have tested `ptex-ng` on my Macbook (Yosemite) with MacTeX 2014. 
+## Guide for Installation
 
-* Moving `ptex-ng` to MacTeX
+### Mac OS X
+
+Before installing `ptex-ng` on your Mac, you are required to make sure that MacTeX 2014 had been installed.
+
+* Downloading the `ptex-ng` from [GitHub repository](https://github.com/clerkma/ptex-ng-dist/archive/master.zip).
+* Unpacking the `zip` achieve file, and then moving `./bin/x86_64-darwin/ptex-ng` to the `/usr/texbin/`.
+
+
 ```
-sudo cp ptex-ng /usr/local/texlive/2014/bin/x86_64-darwin/
+sudo cp ./bin/x86_64-darwin/ptex-ng /usr/texbin/
 ```
+* Creating the directory for storing pTeX-ng's format files.
 
-* Creating directory for pTeX-ng's formats
 ```
 sudo mkdir /usr/local/texlive/2014/texmf-var/web2c/ptex-ng
 ```
+* Generating the format files of plain TeX and pLaTeX.
 
-* Creating plain TeX format and pLaTeX format
 ```
 cd ~
 ptex-ng -ini -progname=uptex -jobname=plain *euptex.ini
 ptex-ng -ini -progname=uplatex -jobname=platex *uplatex.ini
-sudo cp *.fmt /usr/local/texlive/2014/texmf-var/web2c/ptex-ng/
-sudo mktexlsr
+sudo mv *.fmt /usr/local/texlive/2014/texmf-var/web2c/ptex-ng/
+sudo texhash
 ```
 
-* Testing of plain TeX and pLaTeX (using `+` and `format`)
+## Test Samples
+
+You could use a `+` sign followed by `format-name` to specify a format file. These samples have been tested on Mac OS X (Yosemite and Mavericks). Modify the font specifying part if needed.
+
+* Sample for plain TeX.
+
 ```
 % filename: test-plain.tex
 % ptex-ng +plain test-plain.tex
@@ -31,6 +43,8 @@ sudo mktexlsr
 はいく haiku.
 \bye
 ```
+
+* Sample for pLaTeX.
 
 ```
 %% filename: test-platex.tex
