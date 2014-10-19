@@ -6,7 +6,7 @@
 
 Before installing `ptex-ng` on your Mac, you are required to make sure that MacTeX 2014 had been installed.
 
-* Downloading the `ptex-ng` from [GitHub repository](https://github.com/clerkma/ptex-ng-dist/archive/master.zip).
+* Downloading the `ptex-ng` from [the GitHub repository](https://github.com/clerkma/ptex-ng-dist/archive/master.zip).
 * Unpacking the `zip` achieve file, and then moving `./bin/x86_64-darwin/ptex-ng` to the `/usr/texbin/`.
 
 
