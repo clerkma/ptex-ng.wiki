@@ -1,6 +1,6 @@
-TODO
+This is a TODO for next version.
 
-1 Inner Data Structure
+1 Rearranging Inner Data Structure
 
 pTeX-ng's array, `eqtb`, will be splited into serval sparse dynamic arrays and one static array. The dynamic arrays are planned to be used to store `catcode`/`uccode`/`lccode`/`sfcode` with the capacity up to 0x10FFFF elements (the upper bound of Unicode). The kinsoku table in pTeX will also be extended to the Unicode range.
 
