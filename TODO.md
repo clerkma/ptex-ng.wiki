@@ -1,17 +1,24 @@
-# sparse arrays
+TODO
 
-* to cover full ranges of Unicode (0-0x10FFFF)
+1 Inner Data Structure
 
-* to merge `catcode` and `kcatcode` into one
+pTeX-ng's array, `eqtb`, will be splited into serval sparse dynamic arrays and one static array. The dynamic arrays are planned to be used to store `catcode`/`uccode`/`lccode`/`sfcode` with the capacity up to 0x10FFFF elements (the upper bound of Unicode). The kinsoku table in pTeX will also be extended to the Unicode range.
 
-* to update `lccode`/`uccode`/`sfcode`
+2 Embedding a Dynamic Programming Language
 
-* to enlarge kinsoku penalty table (> 256)
+Embedding a dynamic programming language is there on the todo list of pTeX-ng. However, I haven't decided which one should be embedded in, and these languages are now taking into consideration:
 
-# primitives
+* Scheme（GNU Guile）
+* JavaScript (V8)
+* Ruby (mruby)
+* Lua
 
-* `\rangecatcode`
+Extensions that are developed for pTeX-ng should not reduce the efficiency of pTeX-ng's typesetting. That is, the embedded-in language will only play a supporting role in the TeX marco programming.
 
-* `\pdfcompresslevel`
+3 Introducing an OpenType Layout Engine
 
-* `\pdfximage` or `\XeTeXpicfile`
+`libm17n` and `libotf` will be introduced into the development of pTeX-ng in the spring of the year 2015. pTeX-ng would have the ability to access the `fmt` file, which allows pTeX-ng to acquire the infomation provided by OpenType font files and write them into `fmt` files (both XeTeX and LuaTeX do not support this feature).
+
+4 Figure Support
+
+There is no primitive that is relating to figures' support, and it will be added into pTeX-ng in nexe spring. Additionally, DVIPDFMx (`libdpx`) is used as a static library for pTeX-ng to output PDF files. However, pTeX-ng does not support EPS figures out of the concern of performance.
