@@ -10,7 +10,7 @@ Embedding a dynamic programming language is there on the todo list of pTeX-ng. H
 
 * Scheme（GNU Guile）
 * JavaScript (V8)
-* Ruby (mruby)
+* **Ruby (mruby)**
 * Lua
 
 Extensions that are developed for pTeX-ng should not reduce the efficiency of pTeX-ng's typesetting. That is, the embedded-in language will only play a supporting role in the TeX marco programming.
