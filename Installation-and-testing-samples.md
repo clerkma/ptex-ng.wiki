@@ -2,17 +2,17 @@
 
 I have tested `ptex-ng` on my Macbook (Yosemite) with MacTeX 2014. 
 
-1. Moving `ptex-ng` to MacTeX
+* Moving `ptex-ng` to MacTeX
 ```
 sudo cp ptex-ng /usr/local/texlive/2014/bin/x86_64-darwin/
 ```
 
-2. Creating directory for pTeX-ng's formats
+* Creating directory for pTeX-ng's formats
 ```
 sudo mkdir /usr/local/texlive/2014/texmf-var/web2c/ptex-ng
 ```
 
-3. Creating plain TeX format and pLaTeX format
+* Creating plain TeX format and pLaTeX format
 ```
 cd ~
 ptex-ng -ini -progname=uptex -jobname=plain *euptex.ini
@@ -21,7 +21,7 @@ sudo cp *.fmt /usr/local/texlive/2014/texmf-var/web2c/ptex-ng/
 sudo mktexlsr
 ```
 
-4. Testing of plain TeX and pLaTeX (using `+` and `format`)
+* Testing of plain TeX and pLaTeX (using `+` and `format`)
 ```
 % filename: test-plain.tex
 % ptex-ng +plain test-plain.tex
