@@ -23,4 +23,4 @@ Extensions that are developed for pTeX-ng should not reduce the efficiency of pT
 
 4 Figure Support
 
-There is no primitive that is relating to figures' support, and it will be added into pTeX-ng in nexe spring. Additionally, DVIPDFMx (`libdpx`) is used as a static library for pTeX-ng to output PDF files. However, pTeX-ng does not support EPS figures out of the concern for performance.
+There is no primitive that is relating to figures' support, and it will be added into pTeX-ng in next spring. Additionally, DVIPDFMx (`libdpx`) is used as a static library for pTeX-ng to output PDF files. However, pTeX-ng does not support EPS figures out of the concern for performance.
