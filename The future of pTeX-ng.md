@@ -1,4 +1,6 @@
-This is a TODO for next version.
+Current version of pTeX-ng does not support VF of TFM, and this feature will be elicited next week. In addition, the function of JVF has been achieved by a C function in pTeX-ng. The next week's build (2014/10/26) of pTeX-ng may only support VF of TFM (but not JVF). 
+
+There are some TODOs for pTeX-ng (2015). 
 
 1 Rearranging Inner Data Structure
 
