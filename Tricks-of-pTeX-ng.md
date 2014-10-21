@@ -2,7 +2,7 @@
 
 ```
 % ptex-ng -suppressfligs test-f-lig.tex
-fill, efficient.
+fill, efficient, flower.
 \bye
 ```
 
