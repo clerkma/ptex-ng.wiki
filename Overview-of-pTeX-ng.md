@@ -26,7 +26,7 @@ Primitives for measuring char's metric from e-TeX are extended to work with kanj
 
 * `\fontchardp`
 
-For example, \the\fontcharwd\tenmin`， will output 5.0pt.
+For example, `\the\fontcharwd\tenmin\`，` will output 5.0pt.
 
 
 Anyway, there only four pdfTeX primitives are supported right now and these primitives share the same behavior with those from pdfTeX. They are:
