@@ -5,3 +5,11 @@
 fill, efficient, flower.
 \bye
 ```
+
+* Uasge of TikZ package:
+
+```
+\def\pgfsysdriver{pgfsys-dvipdfm.def}
+\usepackage{tikz}
+```
+
