@@ -1,4 +1,4 @@
-`ptex-ng` has passed the test on OS X (Yosemite, MacBook Pro) and on Windows 7, and is now ready to be released. Here are the guide for installation and serval sample for testing.
+`ptex-ng` has passed the tests on OS X (Yosemite, MacBook Pro) and Windows 7, and is now ready to be released. Here are the guide for installation and serval samples for testing.
 
 ## Guide for Installation
 
