@@ -37,8 +37,6 @@ You could use a `+` sign followed by `format-name` to specify a format file. The
 ```
 % filename: test-plain.tex
 % ptex-ng +plain test-plain.tex
-\special{pdf:mapline + upjisr-h UniJIS-UTF16-H !Ryumin-Light}
-\special{pdf:mapline + upjisg-h UniJIS-UTF16-H !GothicBBB-Medium}
 \tenmin
 はいく haiku.
 \bye
@@ -49,8 +47,6 @@ You could use a `+` sign followed by `format-name` to specify a format file. The
 ```
 %% filename: test-platex.tex
 %% ptex-ng +platex test-platex.tex
-\special{pdf:mapline + upjisr-h UniJIS-UTF16-H !Ryumin-Light}
-\special{pdf:mapline + upjisg-h UniJIS-UTF16-H !GothicBBB-Medium}
 \documentclass{ujarticle}
 \begin{document}
 \title{愛読書の印象}
