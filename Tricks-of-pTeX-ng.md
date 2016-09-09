@@ -6,7 +6,7 @@ fill, efficient, flower.
 \bye
 ```
 
-* Uasge of TikZ package:
+* Usage of TikZ package:
 
 ```
 \def\pgfsysdriver{pgfsys-dvipdfm.def}
