@@ -10,6 +10,7 @@ pTeX-ng is able to work on Windows, Mac OS X, Linux and Android.
 
 # Output issues
 
+[hi clerk - i hope the license of yout code is really gplv2-or-later, because if it's gplv2-only, many complications ensue. that's why tug released the original y&y code under gplv2-or-later. --karl]
 Because pTeX-ng uses libdpx, a library version of DVIPDFMx, as its output backend, pTeX-ng could generate PDF file directly. Compared with pdfTeX and XeTeX, who are also have this ability, the new pTeX-ng has serval advantages. The extending pdfTeX uses a non-trival way to support kanji and tate text (pdfTeX does not support OpenType and CMap of CJK). XeTeX uses `popen` to open a pipe to send XDV data to DVIPDFMx, and then generate the PDF output. However, pTeX-ng is **linked** with libdpx. PDF operations in pTeX-ng, such as creating a new page or outputing a char/kanji, are done by a direct call of libdpx's C funcions. Hence, pTeX-ng provides a much better and faster way to generate PDF file. 
 
 pTeX-ng does not support DVI.
